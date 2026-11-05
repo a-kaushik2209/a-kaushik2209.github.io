@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aryan Kaushik</title>
+<meta name="description" content="Aryan Kaushik is a founder of ClearBound Labs and an undergraduate researcher in New Delhi, working on reliable machine learning systems.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1c1c1c;
+    --muted: #5f5f5f;
+    --line: #e2e2e2;
+    --link: #1a4f8b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141414;
+      --text: #e8e8e8;
+      --muted: #a3a3a3;
+      --line: #333333;
+      --link: #8ab8ee;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 Georgia, "Times New Roman", serif;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 56px 20px 72px; }
+  header { display: grid; grid-template-columns: minmax(0, 1fr) 128px; column-gap: 32px; align-items: center; }
+  .photo { display: block; width: 100%; height: auto; border-radius: 6px; }
+  @media (max-width: 520px) {
+    main { padding-top: 32px; }
+    header { grid-template-columns: minmax(0, 1fr) 92px; column-gap: 16px; align-items: start; }
+    h1 { font-size: 28px; }
+  }
+  h1 { font-size: 32px; font-weight: normal; line-height: 1.2; margin: 0 0 8px; }
+  h2 {
+    font: 600 13px/1.4 Arial, Helvetica, sans-serif;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-top: 1px solid var(--line);
+    padding-top: 20px;
+    margin: 36px 0 14px;
+  }
+  p { margin: 0 0 12px; }
+  a { color: var(--link); text-underline-offset: 2px; }
+  .role { margin: 0; }
+  .meta, .links { color: var(--muted); }
+  .links { margin-top: 10px; }
+  .item { margin-bottom: 18px; }
+  .item p { margin: 0; }
+  .item .meta { font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <div>
+    <h1>Aryan Kaushik</h1>
+    <p class="role">Founder, <a href="https://clearboundlabs.com">ClearBound Labs</a></p>
+    <p class="role">Undergraduate researcher, New Delhi, India</p>
+    <p class="links">
+      <a href="mailto:aryan@clearboundlabs.com">aryan@clearboundlabs.com</a> ·
+      <a href="https://github.com/a-kaushik2209">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/aryan-2209-kaushik/">LinkedIn</a>
+    </p>
+    </div>
+    <img class="photo" src="photo.jpg" alt="Aryan Kaushik" width="351" height="477">
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>I study why neural networks fail and how to make them dependable. My work covers language models, retrieval systems, training reliability and representation learning.</p>
+    <p>I founded ClearBound Labs with Mitul Gupta. The lab builds research and open infrastructure for reliable AI systems. I am also completing a Bachelor of Technology in Information Technology and Engineering at Maharaja Agrasen Institute of Technology (GGSIPU), expected in 2028.</p>
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+    <div class="item">
+      <p><a href="https://icml.cc/virtual/2026/67408">Adaptive Termination in Agentic Multimodal RAG via Cross-Modal Evidence Grounding</a></p>
+      <p class="meta">SCALE Workshop, ICML 2026</p>
+    </div>
+    <p>Two first-author papers on language models are under review.</p>
+  </section>
+
+  <section>
+    <h2>Open-source research software</h2>
+    <div class="item">
+      <p><a href="https://github.com/a-kaushik2209/ARC">ARC: Autonomous Recovery Controller</a></p>
+      <p>A PyTorch library that detects training failures and recovers from them automatically. Tested on models from 10M to 2.6B parameters.</p>
+      <p class="meta"><a href="https://arc.clearboundlabs.com">Project site</a> · <a href="https://pypi.org/project/arc-training/">PyPI</a></p>
+    </div>
+    <div class="item">
+      <p><a href="https://github.com/a-kaushik2209/atom-foundation-model">ALFM: Atom-Level Foundation Model</a></p>
+      <p>A pretrained graph encoder and training pipeline for predicting materials properties.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Research experience</h2>
+    <div class="item">
+      <p>Divine Lab, Indian Institute of Technology Delhi</p>
+      <p class="meta">AI/ML Development Intern, June 2026 to present</p>
+      <p>Predictive models of user attention on web and mobile interfaces, including their production serving pipeline.</p>
+    </div>
+    <div class="item">
+      <p>Center for Advanced Modeling of Materials &amp; Manufacturing Processes</p>
+      <p class="meta">Research Intern, Pullman, WA, October 2025 to March 2026</p>
+      <p>Self-supervised pretraining of graph neural networks on 238,865 crystal structures.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Recognition</h2>
+    <p>Selected Scholar, Amazon Machine Learning Summer School, 2026</p>
+    <p>National Finalist and Delhi Regional Winner, AMD Slingshot, 2026</p>
+    <p>Finalist, Smart India Hackathon, 2025</p>
+  </section>
+
+</main>
+</body>
+</html>
