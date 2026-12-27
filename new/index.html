@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aryan Kaushik</title>
+<meta name="description" content="Aryan Kaushik, co-founder of ClearBound Labs and undergrad AI researcher in New Delhi.">
+<meta property="og:title" content="Aryan Kaushik">
+<meta property="og:description" content="Co-founder of ClearBound Labs, undergrad AI researcher.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f03e16'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='20' text-anchor='middle' fill='%23fff'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111112);--ink:light-dark(#111112,#f1f1f2);--soft:light-dark(#66666c,#a0a0a8);--line:light-dark(#e4e4e7,#2b2b2f);--hot:light-dark(#f03e16,#ff6440)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Geist,system-ui,sans-serif;overflow-x:clip;transition:background .35s,color .35s}
+.page{max-width:1000px;margin:auto;padding:20px max(5vw,18px) 64px}
+a{color:inherit;text-decoration-color:var(--hot);text-decoration-thickness:2px;text-underline-offset:4px}
+a:hover{color:var(--hot)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--hot);outline-offset:3px;border-radius:4px}
+p{margin:0 0 1em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;font-size:16px}
+#theme{padding:0;color:var(--soft)}#theme:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 270px;grid-template-areas:"hi pic" "bio pic";grid-template-rows:auto 1fr;gap:0 64px;margin-top:48px}
+.hi{grid-area:hi}.pic{grid-area:pic}.bio{grid-area:bio;max-width:58ch}
+h1{font-size:clamp(44px,8vw,68px);line-height:1;font-weight:600;letter-spacing:-.045em;margin:0 0 14px}
+.role{color:var(--soft);margin-bottom:30px}
+.photo{display:block;aspect-ratio:4/5;width:100%;height:auto;border-radius:16px;background:#f03e16;object-fit:cover}
+.links{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;margin-top:22px}
+.links a{padding:8px 0;overflow-wrap:anywhere}
+#copy{padding:0;color:var(--soft);font-size:15px;margin-left:-12px}#copy:hover{color:var(--ink)}
+@media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"hi" "pic" "bio";margin-top:28px}.photo{width:min(240px,66vw);margin-bottom:28px}.role{margin-bottom:22px}}
+</style>
+<header class="top"><span>Aryan Kaushik</span><button id="theme" type="button">Lights off</button></header>
+
+<main>
+<section class="hero">
+  <div class="hi">
+    <h1>Hey, I'm Aryan.</h1>
+    <p class="role">Co-founder of ClearBound Labs, undergrad researcher, New Delhi</p>
+  </div>
+  <div class="pic"><img class="photo" src="aryan.webp" width="780" height="975" alt="Aryan smiling, in a black blazer and black T-shirt"></div>
+  <div class="bio">
+    <p>I co-founded <a href="https://clearboundlabs.com">ClearBound Labs</a>, an AI research company. We work on why models break while they're training, how to make them more reliable, and what's actually going on inside them.</p>
+    <p>We make <a href="https://pypi.org/project/arc-training/">ARC</a>, an open-source tool for PyTorch. When a training run goes wrong, it takes the model back to the last healthy checkpoint. It's had around 14,000 downloads on PyPI so far.</p>
+    <p>I'm also in third year at Maharaja Agrasen Institute of Technology, studying Information Technology and Engineering. The papers are further down.</p>
+    <p>Most days I'm working. When I'm not, I'm watching films. I'm a proper cinephile, old stuff and new stuff. I support Real Madrid, obviously. I used to be very good at chess. Now I'm rusty, so please don't challenge me yet.</p>
+    <div class="links">
+      <a href="mailto:aryan@clearboundlabs.com">aryan@clearboundlabs.com</a><button id="copy" type="button">Copy</button>
+      <a href="https://github.com/a-kaushik2209">GitHub</a>
+      <a href="https://www.linkedin.com/in/aryan-2209-kaushik/">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.papers{margin-top:72px}
+h2{font-size:30px;line-height:1.1;font-weight:600;letter-spacing:-.03em;margin:0 0 10px}
+.paper{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:0 64px;padding:22px 0;border-top:1px solid var(--line)}
+.paper:first-of-type{border-top:0}
+h3{font-size:18px;line-height:1.4;font-weight:600;letter-spacing:-.01em;margin:0 0 6px;text-wrap:pretty}
+.paper p{margin:0}
+.who,.venue{color:var(--soft);font-size:15px;line-height:1.55}
+.paper .who{margin-top:6px}.who b{color:var(--ink);font-weight:500}
+.venue{padding-top:2px}
+@media(max-width:720px){.paper{grid-template-columns:minmax(0,1fr)}.venue{grid-row:1;padding:0 0 4px}.papers{margin-top:56px}}
+</style>
+<section class="papers">
+  <h2>Papers</h2>
+  <article class="paper">
+    <div><h3>New first-author paper</h3><p>It's in. Title and link go up once the final version is done.</p></div>
+    <div class="venue">Findings of AAMAS 2027</div>
+  </article>
+  <article class="paper">
+    <div><h3><a href="https://icml.cc/virtual/2026/67408">Adaptive Termination in Agentic Multimodal RAG via Cross Modal Evidence Grounding</a></h3>
+    <p>How an AI system that searches through text and images can tell it has enough evidence, and stop.</p>
+    <p class="who">Kshitij Dahiya, <b>Aryan Kaushik</b>, Utkarsh Singh</p></div>
+    <div class="venue">SCALE Workshop, ICML&nbsp;2026<br>Poster</div>
+  </article>
+  <article class="paper">
+    <div><h3>When Does DiffBIR Beat the Input? A Multi Objective Audit Across Gaussian Blur Severities</h3>
+    <p>Sometimes a slightly blurry photo is better left alone. We checked when restoring it really helps.</p>
+    <p class="who">Raaghav Kapoor, <b>Aryan Kaushik</b>, Saloni, Kshitij Dahiya, Utkarsh Singh, Kartik Tiwari, Sachin Gupta</p></div>
+    <div class="venue">MultiRobust Workshop, AAAI&nbsp;2027</div>
+  </article>
+  <article class="paper">
+    <div><h3>Feasibility Before Locality: Auditing Competing Objectives in Knowledge Editing</h3>
+    <p>If you change a fact inside a language model, first check the change worked. Then check what else it broke.</p>
+    <p class="who">Kartik Tiwari, Utkarsh Singh, <b>Aryan Kaushik</b>, Kshitij Dahiya, Raaghav Kapoor, Saloni</p></div>
+    <div class="venue">MultiRobust Workshop, AAAI&nbsp;2027</div>
+  </article>
+  <article class="paper">
+    <div><h3>Defense in Depth for Self-Hosted Large Language Models: A Retraining-Free Input Gatekeeper and Output Firewall Against Prompt Injection</h3>
+    <p>Checking what goes into a model and what comes out, to catch prompt injection without retraining it.</p>
+    <p class="who">Rehan I. Mokashi, Sana Tasneem, Laxmi Limbikai, <b>Aryan Kaushik</b>, Sarasvathi&nbsp;V</p></div>
+    <div class="venue">ICSISCET 2026<br>Springer LNNS proceedings expected</div>
+  </article>
+</section>
+</main>
+</div>
+<script>
+{
+  const $=i=>document.getElementById(i), root=document.documentElement, mq=matchMedia('(prefers-color-scheme: dark)');
+  const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':mq.matches;
+  const label=()=>{$('theme').textContent=isDark()?'Lights on':'Lights off'};
+  try{const s=localStorage.getItem('theme');if(s==='dark'||s==='light')root.dataset.theme=s}catch(e){}
+  $('theme').addEventListener('click',()=>{const t=isDark()?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}label()});
+  mq.addEventListener('change',label);
+  new MutationObserver(label).observe(root,{attributes:true,attributeFilter:['data-theme']});
+  label();
+
+  $('copy').addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText('aryan@clearboundlabs.com');$('copy').textContent='Copied'}catch(e){$('copy').textContent='Select it instead'}
+    setTimeout(()=>{$('copy').textContent='Copy'},1800);
+  });
+}
+</script>
+</body>
+</html>
